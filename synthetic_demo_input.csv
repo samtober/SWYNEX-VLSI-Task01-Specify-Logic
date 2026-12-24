@@ -1,0 +1,7 @@
+case_id,reset,enable,input_a,input_b,expected_output
+SYN01,0,1,0,0,0
+SYN02,0,1,0,1,0
+SYN03,0,1,1,0,0
+SYN04,0,1,1,1,1
+SYN05,1,1,1,1,0
+SYN06,0,0,1,1,1
