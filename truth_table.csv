@@ -1,0 +1,7 @@
+reset,enable,input_a,input_b,previous_output,output_next,meaning
+1,X,X,X,X,0,Synchronous active-high reset clears output
+0,0,X,X,Q,Q,Disabled: hold previous output
+0,1,0,0,X,0,Enabled AND logic
+0,1,0,1,X,0,Enabled AND logic
+0,1,1,0,X,0,Enabled AND logic
+0,1,1,1,X,1,Enabled AND logic
