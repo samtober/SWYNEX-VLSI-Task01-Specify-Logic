@@ -1,0 +1,7 @@
+case_id,reset,enable,input_a,input_b,expected_output,observed_output,match
+SYN01,0,1,0,0,0,0,True
+SYN02,0,1,0,1,0,0,True
+SYN03,0,1,1,0,0,0,True
+SYN04,0,1,1,1,1,1,True
+SYN05,1,1,1,1,0,0,True
+SYN06,0,0,1,1,1,0,False
