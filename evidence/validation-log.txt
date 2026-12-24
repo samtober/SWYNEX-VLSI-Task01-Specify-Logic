@@ -1,0 +1,5 @@
+Software simulation evidence (Python model)
+Run command: python controller.py synthetic_demo_input.csv simulation_results.csv
+Observed sample: 6 synthetic records; output calculated using documented reset/enable/AND rules.
+Validation cases: T01 normal case PASS; T02 missing input rejected PASS; T03 non-binary enable rejected PASS.
+No hardware or RTL simulator evidence is claimed.
