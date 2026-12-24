@@ -1,0 +1,19 @@
+Completed SWYNEX VLSI Design Internship – Task 01: “Specify Logic” for a simulated digital controller.
+
+In this task, I documented a controller’s truth table and clock/reset assumptions, built a Python simulation, and validated its behavior with normal, missing-input, and invalid-input test cases.
+
+Key decisions:
+• Synchronous active-high reset
+• Enable-low holds the previous output
+• When enabled, output = input_a AND input_b
+• Missing or non-binary inputs are rejected instead of silently replaced
+
+I also documented the assumptions and limitations so the work can be reproduced and reviewed.
+
+Note: The Boolean function and reset semantics were assumed for this practice simulation because they were not specified in the task brief. The demo data is synthetic; original practice data was not available in my working files. This is a software simulation, not hardware verification.
+
+Project files and truth table: https://github.com/samtober/SWYNEX-VLSI-Task01-Specify-Logic
+Demo: [ATTACH SCREEN RECORDING OR SCREENSHOT]
+
+@SWYNEX Technologies
+#SWYNEX #Internship #VLSI #DigitalDesign #LogicDesign #PythonSimulation
