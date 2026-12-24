@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input: reset=0, enable=1, A=1, B=1",1,1,PASS,simulated rising clock edge; output=1
+T02,Missing input: input_b is blank,ERROR: reject input,ERROR: missing/invalid binary input,PASS,simulator rejects row; no silent default
+T03,Constraint violation: enable=2 (not binary),ERROR: reject input,ERROR: missing/invalid binary input,PASS,binary range check rejects invalid control
